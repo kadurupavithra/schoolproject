@@ -1,0 +1,70 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Admin Navbar */
+.header {
+    background-color: skyblue;
+    height: 70px;
+    width: 100%;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+}
+
+.header a {
+    text-decoration: none;
+}
+
+/* Logout */
+.logout {
+    padding-right: 0;
+}
+
+/* Sidebar */
+ul {
+    background-color: #424a5b;
+    width: 16%;
+    height: calc(100vh - 70px);
+
+    position: fixed;
+    top: 70px;
+    left: 0;
+
+    padding-top: 5%;
+    text-align: center;
+    overflow-y: auto;
+}
+
+ul li {
+    list-style: none;
+    padding-bottom: 30px;
+    font-size: 15px;
+}
+
+ul li a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+ul li a:hover {
+    color: skyblue;
+}
+
+/* Main Content */
+.content {
+    margin-left: 20%;
+    margin-top: 30px;
+    padding: 20px;
+}

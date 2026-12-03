@@ -1,0 +1,259 @@
+
+/* Universal Selector */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Navigation Bar */
+nav {
+    position: fixed;
+    top: 0;
+    background-color: skyblue;
+    height: 70px;
+    width: 100%;
+    z-index: 10;
+}
+
+/* Logo */
+.logo {
+    font-size: 25px;
+    position: relative;
+    left: 5%;
+    color: white;
+    font-weight: bold;
+    line-height: 70px;
+}
+
+/* Navigation List */
+nav ul {
+    position: relative;
+    float: right;
+    margin-right: 20px;
+}
+
+nav ul li {
+    display: inline-block;
+    line-height: 70px;
+    margin: 0 5px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+}
+
+/* Main Image */
+.main_img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.section1 {
+    padding-top: 70px;
+    position: relative;
+}
+
+/* Image Text */
+.img_text {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    background-color: midnightblue;
+    padding: 15px 20px;
+    font-size: 35px;
+    text-align: center;
+}
+
+/* Welcome Section */
+.welcome {
+    padding-top: 70px;
+    padding-bottom: 30px;
+}
+
+.welcome_img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.welcome p {
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* Teacher and Course Images */
+.teacher {
+    width: 90%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.container p {
+    padding-top: 10px;
+    font-size: 15px;
+}
+
+/* Section Headings */
+center h1 {
+    padding-top: 30px;
+    padding-bottom: 20px;
+}
+
+/* Admission Heading */
+.adm {
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+/* Admission Form */
+.admission_form {
+    text-align: center;
+    padding-bottom: 40px;
+}
+
+.adm_int {
+    padding-top: 15px;
+}
+
+/* Labels */
+.label_text {
+    display: inline-block;
+    width: 100px;
+    text-align: right;
+    padding-right: 10px;
+}
+
+/* Input Fields */
+.input_deg {
+    width: 30%;
+    height: 40px;
+    border-radius: 25px;
+    border: 1px solid blue;
+    padding: 10px;
+}
+
+/* Textarea */
+.input_txt {
+    width: 30%;
+    height: 120px;
+    border-radius: 15px;
+    border: 1px solid blue;
+    padding: 10px;
+    vertical-align: middle;
+}
+
+/* Submit Button */
+#submit {
+    width: 15%;
+    margin-left: 100px;
+}
+
+/* Footer */
+footer {
+    background-color: black;
+    height: 70px;
+    width: 100%;
+}
+
+.footer_text {
+    text-align: center;
+    color: white;
+    padding-top: 22px;
+    font-size: 18px;
+}
+
+/* Login Page CSS */
+.form_deg {
+    padding-top: 200px;
+}
+
+.label_deg {
+    display: inline-block;
+    color: skyblue;
+    width: 100px;
+    text-align: right;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.login_form {
+    background-color: black;
+    width: 400px;
+    padding: 70px 20px;
+}
+
+.title_deg {
+    background-color: skyblue;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    width: 400px;
+    padding: 10px;
+    font-size: 20px;
+}
+.body_deg {
+    /* background-image: url("playground.jpg"); */
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+}
+
+
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+
+    nav {
+        height: auto;
+        min-height: 70px;
+    }
+
+    .logo {
+        left: 10px;
+        font-size: 20px;
+    }
+
+    nav ul {
+        float: none;
+        margin: 0;
+        text-align: center;
+    }
+
+    nav ul li {
+        margin: 0 4px;
+        line-height: 45px;
+    }
+
+    nav ul li a {
+        font-size: 14px;
+    }
+
+    .img_text {
+        font-size: 20px;
+        width: 85%;
+    }
+
+    .input_deg,
+    .input_txt {
+        width: 65%;
+    }
+    
+    #submit {
+        width: 30%;
+        margin-left: 0;
+  
+    }
+
+    .teacher {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+}
